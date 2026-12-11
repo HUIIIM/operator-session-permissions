@@ -34,3 +34,7 @@ This package guides design and audit only. Until the implementation precondition
 ## License
 
 License: see the LICENSE file in this repository (to be finalized by the publishing line at repository ingest).
+
+---
+
+Jiahui Miao — Participates in 3GPP working on 6G core network standards; founder of vertciti, building [N=1 personal AI infrastructure](https://vertciti.com/en/answers/n1-personal-ai/).
