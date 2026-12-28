@@ -2,12 +2,36 @@
 
 A publishable skill package that makes "what is this agent session allowed to do?" an explicit, named, auditable fact frozen at creation time - named access policies, creation-time snapshot freeze, a meta-tool three-stage discipline, a fail-closed rule set with a registered error-code table, and redemption-style OAuth callback verification for tool-executing agents.
 
+`operator-session-permissions` 是一个技能包：把「这个 agent 会话被允许做什么」变成一条有名字、可审计、在会话创建时冻结的事实。供设计、实现或审计 agent 工具权限的工程师与审阅者使用；只指导设计与审计，不含可运行的实现。
+
+| | |
+|---|---|
+| Status | early · newest tag `v1.0.1`; design and audit guidance only, with no implementation and no automated tests in this repository |
+| Type | Agent skill, entry point [SKILL.md](SKILL.md) |
+| Languages | English; the canonical design [references/design-v0.2.md](references/design-v0.2.md) is in Chinese |
+| Licence | MIT ([LICENSE](LICENSE)) |
+| Contact | Security: [SECURITY.md](SECURITY.md) · Product: [vertciti.com](https://vertciti.com) |
+
+[Product one-pager · 产品一页纸](docs/PRODUCT.md) · [Changelog](CHANGELOG.md)
+
+## Quick start
+
+```bash
+git clone https://github.com/HUIIIM/operator-session-permissions
+```
+
+1. Load `SKILL.md` as a skill in your agent.
+2. Give the agent the prompt and the listed materials of Case 1 in [evals/smoke.md](evals/smoke.md), without showing it the expected output.
+3. Compare its answer with the expected output and the fail criteria in the same file.
+
 ## Package structure
 
 ```
 operator-session-permissions/
 |-- SKILL.md            # the skill itself: mental model, workflow S1-S5, execution contract
 |-- README.md           # this file
+|-- docs/
+|   `-- PRODUCT.md      # product one-pager (Chinese)
 |-- references/
 |   |-- design-v0.2.md                  # canonical design, verbatim (Chinese)
 |   |-- error-codes.md                  # error-code registry (design section 6.3 extract)
@@ -31,9 +55,13 @@ The canonical design is design v0.2, finalized on 2026-10-16 after passing a dua
 
 This package guides design and audit only. Until the implementation preconditions (an internal review record, not published with this package) are closed in implementation review and both review gates have issued written closure records, any implementation of this design runs only in development environments with no real credentials, no production data, and no real user accounts; publication of this package does not constitute a production-access license for any hosted authorization layer, which requires separate approval.
 
+## Security
+
+Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md), not in a public issue. The templates and evals use fictional identifiers only; never add real credentials, account identifiers or production data to them.
+
 ## License
 
-License: see the LICENSE file in this repository (to be finalized by the publishing line at repository ingest).
+MIT. Copyright (c) 2026 Jiahui Miao. See [LICENSE](LICENSE).
 
 ---
 
