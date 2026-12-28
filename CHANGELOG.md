@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- README: status table, quick start and security section; the licence line
+  now states MIT, matching LICENSE.
+- Product one-pager (`docs/PRODUCT.md`).
+- CODEOWNERS, `.editorconfig`, Dependabot, secret scanning and OpenSSF
+  Scorecard workflows.
+
 ## 1.0.0 - 2026-11-01 (sealed release)
 
 - Skill body integrated: SKILL.md (full operating layer), README,
